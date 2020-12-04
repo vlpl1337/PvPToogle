@@ -1,0 +1,8 @@
+name: PvPToogle
+version: 1.0.1
+author: DarkPhantom1337
+description: PvPToogle 
+main: ua.darkphantom1337.pvptoogle.Main
+commands:
+  pvp:
+    aliases: [pvpstatus]
